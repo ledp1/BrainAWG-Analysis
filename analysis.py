@@ -23,7 +23,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 try:
-    from Bio import SeqIO
+    from Bio import SeqIO  # type: ignore[reportMissingImports]
 except ImportError:
     SeqIO = None
 
