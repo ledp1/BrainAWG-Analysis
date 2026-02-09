@@ -1,3 +1,5 @@
+![Plot](plot.png)
+
 # BrainAWG-Analysis
 
 This repository contains `analysis.py`, a Python script for analyzing OSDR brain
